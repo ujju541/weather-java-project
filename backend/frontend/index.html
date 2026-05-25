@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="slider-container">
+        <button class="theme-toggle" onclick="toggleTheme()">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="slider-wrapper">
+        <div class="slide active" id="slide1">
+            <div class="slide-content">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Weather Forecast App</span>
+                    </h1>
+                    <p class="hero-subtitle">Stay ahead with accurate weather predictions</p>
+                    <div class="weather-icons-hero">
+                        <div class="weather-icon-item"><i class="fas fa-sun"></i><span>Sunny</span></div>
+                        <div class="weather-icon-item"><i class="fas fa-cloud"></i><span>Cloudy</span></div>
+                        <div class="weather-icon-item"><i class="fas fa-cloud-rain"></i><span>Rainy</span></div>
+                        <div class="weather-icon-item"><i class="fas fa-bolt"></i><span>Storm</span></div>
+                    </div>
+                    <button class="cta-button" onclick="nextSlide()">Get Started <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" id="slide2">
+            <div class="slide-content">
+                <div class="container">
+                    <h1>Weather Forecast App</h1>
+                    <p class="slide-subtitle">Check weather anywhere in the world</p>
+
+                    <div class="search-box">
+                        <input type="text" id="city" placeholder="Enter city name">
+                        <button onclick="getWeather()"><i class="fas fa-search"></i> Search</button>
+                    </div>
+
+                    <div class="weather-card">
+                        <h2 id="cityName">Enter a city</h2>
+                        <p id="temperature">Temperature: -- °C</p>
+                        <p id="description">Weather: --</p>
+                        <p id="humidity">Humidity: --%</p>
+                        <p id="wind">Wind Speed: -- km/h</p>
+                    </div>
+
+                    <div class="slide-nav">
+                        <button class="nav-button" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+                        <button class="nav-button" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" id="slide3">
+            <div class="slide-content">
+                <h1>Features</h1>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>Global Coverage</h3>
+                        <p>Weather data for cities worldwide</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Real-time Updates</h3>
+                        <p>Live weather conditions</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-palette"></i>
+                        <h3>Dynamic Themes</h3>
+                        <p>Backgrounds change with weather</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-wind"></i>
+                        <h3>Detailed Info</h3>
+                        <p>Temperature, humidity, wind & more</p>
+                    </div>
+                </div>
+                
+                <div class="slide-nav">
+                    <button class="nav-button" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-button" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" id="slide4">
+            <div class="slide-content">
+                <h1>About</h1>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>This weather app provides accurate forecasts using OpenWeatherMap API. Get real-time weather data including temperature, humidity, wind speed, and conditions for any city around the globe.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">OpenWeatherMap API</span>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                </div>
+                
+                <div class="slide-nav">
+                    <button class="nav-button" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-button" onclick="firstSlide()"><i class="fas fa-home"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slider-dots">
+        <span class="dot active" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+    </div>
+    <div class="developer-credit">
+        Developed by Ujjwal Golawat
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

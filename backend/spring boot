@@ -1,0 +1,8 @@
+@RestController
+public class WeatherController {
+
+    @GetMapping("/")
+    public String home() {
+        return "Weather Forecast Backend Running";
+    }
+}
